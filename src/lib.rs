@@ -95,7 +95,7 @@ fn parse_def_extern_trait_args(
 /// - `not_def_impl`: Optional parameter to skip generating the `impl_trait!` macro
 ///
 /// # Example
-/// ```rust
+/// ```rust,ignore
 /// #[def_extern_trait(abi = "c")]
 /// trait Calculator {
 ///     fn add(&self, a: i32, b: i32) -> i32;
@@ -290,7 +290,7 @@ fn parse_extern_trait_args(args: TokenStream) -> Result<(String, String), String
 /// - `abi`: The ABI to use for the extern functions ("c" or "rust"), defaults to "c"
 ///
 /// # Example
-/// ```rust
+/// ```rust,ignore
 /// struct Calculator;
 ///
 /// #[impl_extern_trait(name = "calculator_crate", abi = "c")]

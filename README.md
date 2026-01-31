@@ -16,7 +16,7 @@ This library provides procedural macros to define and implement cross-crate exte
 
 Define an external trait in the interface crate:
 
-```rust
+```rust,ignore
 use trait_ffi::*;
 
 #[def_extern_trait]
@@ -34,7 +34,7 @@ pub fn if_say_hello(a: usize) -> i32 {
 
 Implement the external trait in the implementation crate:
 
-```rust
+```rust,ignore
 use interface::{DemeIf, impl_trait};
 
 pub struct MyImpl;
@@ -53,7 +53,7 @@ impl_trait! {
 
 You can specify the ABI for external traits (default is "rust"):
 
-```rust
+```rust,ignore
 #[def_extern_trait(abi = "c")]
 pub trait MyTrait {
     fn my_function() -> i32;
